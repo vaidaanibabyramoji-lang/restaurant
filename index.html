@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A luxury dining experience featuring signature dishes, elegant ambiance, and unforgettable hospitality."
+    />
+    <title>Velora Royale | Fine Dining Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" aria-hidden="true">
+      <div class="loader__ring"></div>
+    </div>
+
+    <header class="navbar">
+      <a href="#home" class="logo">Velora Royale</a>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reservation">Reservations</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle theme">☀︎</button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__content reveal">
+          <p class="eyebrow">A Luxury Dining Experience</p>
+          <h1>Where Every Bite Feels Royal</h1>
+          <p>
+            Discover refined flavors, candlelit elegance, and impeccable service in the heart of the city.
+          </p>
+          <div class="hero__actions">
+            <a href="#reservation" class="btn btn--primary">Book a Table</a>
+            <a href="#menu" class="btn btn--secondary">View Menu</a>
+          </div>
+          <div class="hero__highlights">
+            <div><strong>4.9★</strong><span>Dining rating</span></div>
+            <div><strong>15+</strong><span>Signature dishes</span></div>
+            <div><strong>24/7</strong><span>Private service</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about reveal">
+        <div class="section__heading">
+          <p class="eyebrow">Our Story</p>
+          <h2>Crafted with passion, served with elegance</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__content">
+            <p>
+              Velora Royale is a modern fine-dining destination where traditional recipes meet contemporary flair.
+              Since opening its doors, the restaurant has become known for artistry on the plate and warmth in every detail.
+            </p>
+            <p>
+              From slow-cooked curries to flame-kissed tandoori specialties, our kitchen celebrates indulgence with a touch of drama.
+            </p>
+            <div class="chef-card">
+              <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Chef preparing fine dining dishes" />
+              <div>
+                <h3>Chef Arjun Mehta</h3>
+                <p>Executive Chef & Culinary Visionary</p>
+              </div>
+            </div>
+          </div>
+          <div class="about__image">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Elegant restaurant interior" />
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu reveal">
+        <div class="section__heading">
+          <p class="eyebrow">Signature Menu</p>
+          <h2>Luxury plates for every craving</h2>
+        </div>
+        <div class="menu__categories">
+          <button class="menu__filter active" data-category="all">All</button>
+          <button class="menu__filter" data-category="starters">Starters</button>
+          <button class="menu__filter" data-category="main">Main Course</button>
+          <button class="menu__filter" data-category="biryani">Biryani</button>
+          <button class="menu__filter" data-category="chinese">Chinese</button>
+          <button class="menu__filter" data-category="tandoori">Tandoori</button>
+          <button class="menu__filter" data-category="seafood">Seafood</button>
+          <button class="menu__filter" data-category="dessert">Desserts</button>
+          <button class="menu__filter" data-category="beverage">Beverages</button>
+        </div>
+        <div class="menu__grid">
+          <article class="menu-card" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Crispy calamari starter" />
+            <div class="menu-card__content">
+              <h3>Golden Calamari</h3>
+              <p>Lightly fried, citrus kissed, served with saffron aioli.</p>
+              <span>$16</span>
+            </div>
+          </article>
+          <article class="menu-card" data-category="main">
+            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=900&q=80" alt="Grilled steak dish" />
+            <div class="menu-card__content">
+              <h3>Truffle Tenderloin</h3>
+              <p>Herb-crusted beef with black garlic jus and roasted vegetables.</p>
+              <span>$34</span>
+            </div>
+          </article>
+          <article class="menu-card" data-category="biryani">
+            <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=80" alt="Biryani dish" />
+            <div class="menu-card__content">
+              <h3>Royal Biryani</h3>
+              <p>Slow-cooked basmati rice with tender lamb and caramelized onions.</p>
+              <span>$24</span>
+            </div>
+          </article>
+          <article class="menu-card" data-category="chinese">
+            <img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=900&q=80" alt="Chinese stir fry dish" />
+            <div class="menu-card__content">
+              <h3>Black Pepper Prawns</h3>
+              <p>Succulent prawns tossed with roasted peppers and wok-charred greens.</p>
+              <span>$23</span>
+            </div>
+          </article>
+          <article class="menu-card" data-category="tandoori">
+            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=80" alt="Tandoori platter" />
+            <div class="menu-card__content">
+              <h3>Smoked Tandoori Platter</h3>
+              <p>A regal spread of chicken tikka, seekh kebab, and saffron naan.</p>
+              <span>$28</span>
+            </div>
+          </article>
+          <article class="menu-card" data-category="seafood">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80" alt="Seafood pasta" />
+            <div class="menu-card__content">
+              <h3>Oceanic Linguine</h3>
+              <p>Clams, mussels, and scallops in a silky white wine broth.</p>
+              <span>$31</span>
+            </div>
+          </article>
+          <article class="menu-card" data-category="dessert">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80" alt="Luxury dessert" />
+            <div class="menu-card__content">
+              <h3>Gold Leaf Tart</h3>
+              <p>Dark chocolate, caramelized hazelnut, and edible gold accents.</p>
+              <span>$14</span>
+            </div>
+          </article>
+          <article class="menu-card" data-category="beverage">
+            <img src="https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=900&q=80" alt="Cocktail drink" />
+            <div class="menu-card__content">
+              <h3>Velora Signature Cocktail</h3>
+              <p>Gin, elderflower, citrus, and a sparkling finish.</p>
+              <span>$15</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section offers reveal">
+        <div class="section__heading">
+          <p class="eyebrow">Special Offers</p>
+          <h2>Indulge in curated experiences</h2>
+        </div>
+        <div class="offers__grid">
+          <article class="offer-card">
+            <h3>Midnight Supper</h3>
+            <p>Enjoy a 3-course chef’s tasting menu under the stars every Friday.</p>
+            <span>From $49</span>
+          </article>
+          <article class="offer-card">
+            <h3>Weekend Brunch</h3>
+            <p>Live jazz, sparkling welcome, and signature pastries every Sunday.</p>
+            <span>From $35</span>
+          </article>
+          <article class="offer-card">
+            <h3>Private Dining</h3>
+            <p>Reserve a candlelit table for intimate celebrations and VIP guests.</p>
+            <span>Book now</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="gallery" class="section gallery reveal">
+        <div class="section__heading">
+          <p class="eyebrow">Gallery</p>
+          <h2>Moments of glamour and flavor</h2>
+        </div>
+        <div class="gallery__grid">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" alt="Fine dining table setting" />
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Chef plating dish" />
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80" alt="Luxury restaurant ambiance" />
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Luxury restaurant interior" />
+        </div>
+      </section>
+
+      <section class="section reviews reveal">
+        <div class="section__heading">
+          <p class="eyebrow">Guest Reviews</p>
+          <h2>What patrons are saying</h2>
+        </div>
+        <div class="reviews__grid">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Every course felt curated and luxurious. The service was flawless.”</p>
+            <strong>— Maya R.</strong>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“The ambiance is breathtaking and the biryani is unforgettable.”</p>
+            <strong>— Daniel P.</strong>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“A top-tier dining experience for celebratory evenings.”</p>
+            <strong>— Sara L.</strong>
+          </article>
+        </div>
+      </section>
+
+      <section id="reservation" class="section reservation reveal">
+        <div class="section__heading">
+          <p class="eyebrow">Reservations</p>
+          <h2>Reserve your table</h2>
+        </div>
+        <form class="reservation__form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="tel" placeholder="Phone Number" required />
+          <input type="email" placeholder="Email Address" required />
+          <input type="date" required />
+          <input type="time" required />
+          <input type="number" placeholder="Guests" min="1" max="12" required />
+          <button type="submit" class="btn btn--primary">Reserve Now</button>
+        </form>
+      </section>
+
+      <section id="contact" class="section contact reveal">
+        <div class="section__heading">
+          <p class="eyebrow">Visit Us</p>
+          <h2>We’re here to welcome you</h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info">
+            <p><strong>Phone:</strong> +1 (555) 014-2233</p>
+            <p><strong>Email:</strong> reservations@veloraroyale.com</p>
+            <p><strong>Address:</strong> 88 Grand Avenue, Downtown District</p>
+            <p><strong>Hours:</strong> Mon–Sun: 5:00 PM – 11:30 PM</p>
+            <div class="social-links">
+              <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+              <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+              <a href="https://youtube.com" target="_blank" rel="noreferrer">YouTube</a>
+            </div>
+          </div>
+          <div class="map-card">
+            <iframe
+              title="Restaurant location"
+              src="https://www.google.com/maps?q=Downtown%20District%20Restaurant&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a href="#home" class="back-to-top" aria-label="Back to top">↑</a>
+    <a href="https://wa.me/15550142233" class="whatsapp" aria-label="Contact on WhatsApp" target="_blank" rel="noreferrer">✆</a>
+
+    <footer class="footer">
+      <p>© 2026 Velora Royale. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#reservation">Reservations</a>
+      </div>
+    </footer>
+
+    <div class="lightbox" aria-hidden="true">
+      <button class="lightbox__close" aria-label="Close preview">×</button>
+      <img src="" alt="Gallery preview" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
